@@ -1,14 +1,77 @@
-# Newark Briefing Desk group Plan
+# Newark Briefing Desk · Group Plan and Build
 
 Source index for **3. Group content system + problem research**. Continue the same evolving group record through Plan, Build, Release and Improve.
 
 - [Public group draft](https://y-just-y.github.io/is373_ci_cd/group-plan.html)
+- [Current Build notes · November 30](https://y-just-y.github.io/is373_ci_cd/group-plan.html#current-build)
 - [Edit the shared HTML source on GitHub](https://github.com/Y-Just-Y/is373_ci_cd/edit/main/group-plan.html) · [HTML source](../group-plan.html)
 - [Read the Civic server copy](https://civic.lwdgyasteri.com/group-plan)
 - [Group Plan repository folder](https://github.com/Y-Just-Y/is373_ci_cd/tree/main/group-plan)
 - [Optional owner workspace editing mirror](https://chatgpt.com/space/page_d3ef2e17c7f48191ab04cb20e265efd4)
 
 GitHub is the shared editing route for verified collaborators. Public copies are reviewed published snapshots; future source edits need review and publication, not automatic synchronization. Juan does not need owner workspace access to read the full draft.
+
+## Current Build · November 30, 2026 Eastern
+
+At Derrick’s request, AI assisted the first briefing feature in the existing
+Civic application. The live `/briefings` page lists imported meeting choices. A signed-in
+owner can create, edit and reload a private draft and assign an existing Civic
+account read-only reviewer access. Source-based drafting is the default: copied
+evidence with citation IDs, not an AI summary. AI-assisted drafting requires an
+explicit method choice.
+
+The immutable source packet contains one meeting passage and up to four agenda
+passages with the same event ID, not the full agenda or voting history. It retains
+text, URLs, IDs, versions and hashes, with a warning when current sources change.
+Revision conflicts preserve unsaved fields and block an older save. Private
+briefings use a separate database from the public source corpus. Approval,
+review decisions and public briefing publication are not implemented.
+
+**AI technical checks, November 30 at 10:34 p.m. Eastern:** Black/Pylint and
+**312 checks** passed: 290 unit/integration tests, 18 APP-003 contracts and four
+real Chromium journeys. These include 20 new mocked-AI boundary tests. Additional
+AI browser inspection covered desktop/390px rendering, saved edit/reload/process
+restart, reviewer read-only access and a simulated source-change warning. These
+are bounded technical checks. A later single live-model trial is documented below;
+the mocked cases do not measure general model quality.
+
+**Live trial:** disposable Civic accounts created and edited source-based drafts
+and one actual `gpt-5-mini` draft. The AI trial used meeting 302235 (version 1)
+and agenda records 517769/517770 (version 2), with allowed citations. AI inspection
+found the listed November 24, 6:30 p.m. Eastern/Council Chamber schedule and the
+towing/impound and salaries topics consistent with the saved packet, preserving
+record stages without occurrence or voting claims. This is one example, not a
+general-quality result or human review. Both draft methods, edits, the owner
+session and reviewer boundary survived an ordinary app restart. Test accounts,
+sessions and drafts were removed afterward.
+
+**Recovery and usage:** four saved SQLite backups were restored into isolated
+temporary files; integrity and every table’s content fingerprint matched.
+Existing users, corpus, source versions and vectors were preserved; Caddy and
+the nightly timer were unchanged. There was one generation, no embedding call
+and no automatic retry; exact cost was not measured. Vector coverage remains
+11 of 17 passages.
+
+- [Issue #11](https://github.com/Y-Just-Y/my-app-studio/issues/11) · branch [`codex/newark-briefing-desk`](https://github.com/Y-Just-Y/my-app-studio/tree/codex/newark-briefing-desk), commit `574fc35f8dbc97b88e4aabd6fec9feeb77c2d151`.
+- [Draft PR #12](https://github.com/Y-Just-Y/my-app-studio/pull/12), stacked on `codex/portfolio-peer-feedback`; no merge is claimed.
+- [Feature guide](https://github.com/Y-Just-Y/my-app-studio/blob/codex/newark-briefing-desk/docs/newark-briefing-desk.md) · [local check receipt](https://github.com/Y-Just-Y/my-app-studio/blob/codex/newark-briefing-desk/docs/checks/newark-briefing-local-2026-11-30.json).
+- **CI:** Linux and Windows both passed [run 46569865034](https://github.com/Y-Just-Y/my-app-studio/actions/runs/46569865034) for deployed application revision `574fc35`.
+- **Hosted feature:** [Civic `/briefings`](https://civic.lwdgyasteri.com/briefings) activated November 30 at 10:43 p.m. Eastern. Briefings, its stylesheet, Ask Newark, research and the personal portfolio returned verified HTTPS 200; anonymous briefing creation returned 401.
+- **Deployment/check receipt:** [hosted verification and recovery](https://github.com/Y-Just-Y/my-app-studio/blob/codex/newark-briefing-desk/docs/checks/newark-briefing-hosted-2026-11-30.json).
+- **Group Build Canvas submission:** Pending; no completed Group Build is claimed.
+
+This is AI-assisted implementation/checking requested by Derrick, not Juan’s own
+build, test or review contribution. Juan’s Civic-account confirmation, further
+work and cross-review remain pending, alongside the planned manual/AI comparison
+and the approval/publication workflow. His previously verified GitHub WRITE
+access is a separate fact. Current Canvas deadlines take precedence over the
+older milestone dates retained below; no new deadline is inferred here.
+
+## Historical Plan index · November 17, 2026 snapshot
+
+The original Plan below is retained with its proposed work, dates and receipts.
+Its “planned” and “no results” statements describe that snapshot; use the current
+Build notes above for the first implemented feature.
 
 ## Proposed workflow
 

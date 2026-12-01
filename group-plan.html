@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Newark Briefing Desk group Plan: proposed source-to-briefing workflow, evidence, responsibilities and checks.">
-<title>IS373 Newark Group Plan with Juan Draft</title>
+<meta name="description" content="Newark Briefing Desk: current first-feature Build notes and the preserved November 17 group Plan snapshot, evidence, responsibilities and checks.">
+<title>Newark Briefing Desk · Group Plan and Build</title>
 <style>
 @page {size: Letter; margin: .67in .68in .7in;}
 *{box-sizing:border-box} body{font-family:Arial,Helvetica,sans-serif;color:#253640;font-size:10pt;line-height:1.43;margin:0}
@@ -44,9 +44,11 @@ footer{border-top:1px solid #ccd8de;margin-top:32px;padding-top:18px;font-size:1
 <a class="skip-link" href="#plan-content">Skip to Plan</a>
 <main id="plan-content" tabindex="-1">
 <header>
-<div class="record-link"><strong>Public group draft</strong> · <a href="https://github.com/Y-Just-Y/is373_ci_cd/edit/main/group-plan.html">Edit shared source on GitHub</a> · <a href="https://civic.lwdgyasteri.com/group-plan">Read Civic server copy</a> · Snapshot November 17, 2026</div>
-<h1>IS373 Newark Group Plan with Juan Draft</h1>
-<nav class="plan-nav" aria-label="Plan sections">
+<div class="record-link"><strong>Public group record</strong> · <a href="https://github.com/Y-Just-Y/is373_ci_cd/edit/main/group-plan.html">Edit shared source on GitHub</a> · <a href="https://civic.lwdgyasteri.com/group-plan">Read Civic server copy</a> · Build notes November 30 · Historical Plan snapshot November 17, 2026</div>
+<h1>Newark Briefing Desk · Group Plan and Build</h1>
+<nav class="plan-nav" aria-label="Record sections">
+<a href="#current-build">Current Build · November 30</a>
+<a href="#historical-plan">Historical Plan · November 17</a>
 <a href="#reader-and-course-problem">Reader and course problem</a>
 <a href="#shared-workflow">Shared workflow</a>
 <a href="#sources-and-permission">Sources and permission</a>
@@ -61,6 +63,26 @@ footer{border-top:1px solid #ccd8de;margin-top:32px;padding-top:18px;font-size:1
 <a href="#changed-checked-and-next">Changed checked and next</a>
 </nav>
 </header>
+<section id="current-build" aria-labelledby="current-build-title">
+<h2 id="current-build-title">Current Build · November 30, 2026 Eastern</h2>
+<p><strong>Implemented and hosted, with AI assistance at Derrick’s request:</strong> <a href="https://civic.lwdgyasteri.com/briefings"><code>/briefings</code></a> lists imported meeting choices. A signed-in owner can create, edit and reload a private draft and assign an existing Civic account read-only reviewer access. Source-based drafting is the default: copied evidence with citation IDs, not an AI summary. AI-assisted drafting requires an explicit method choice.</p>
+<p>The immutable source packet contains <strong>one meeting passage and up to four agenda passages with the same event ID</strong>, not the full agenda or voting history. It retains text, URLs, IDs, versions and hashes, with a warning when current sources change. Revision conflicts preserve unsaved fields and block an older save. Private briefings use a separate database from the public source corpus. <strong>Approval, review decisions and public briefing publication are not implemented.</strong></p>
+<p><strong>AI technical checks, November 30 at 10:34 p.m. Eastern:</strong> Black/Pylint and <strong>312 checks</strong> passed: 290 unit/integration tests, 18 APP-003 contracts and four real Chromium journeys. These include 20 new mocked-AI boundary tests. Additional AI browser inspection covered desktop/390px rendering, saved edit/reload/process restart, reviewer read-only access and a simulated source-change warning. These are bounded technical checks. A later single live-model trial is documented below; the mocked cases do not measure general model quality.</p>
+<p><strong>Live trial:</strong> disposable Civic accounts created and edited source-based drafts and one actual <code>gpt-5-mini</code> draft. The AI trial used meeting 302235 (version 1) and agenda records 517769/517770 (version 2), with allowed citations. AI inspection found the listed November 24, 6:30 p.m. Eastern/Council Chamber schedule and the towing/impound and salaries topics consistent with the saved packet, preserving record stages without occurrence or voting claims. This is one example, not a general-quality result or human review. Both draft methods, edits, the owner session and reviewer boundary survived an ordinary app restart. Test accounts, sessions and drafts were removed afterward.</p>
+<p><strong>Recovery and usage:</strong> four saved SQLite backups were restored into isolated temporary files; integrity and every table’s content fingerprint matched. Existing users, corpus, source versions and vectors were preserved; Caddy and the nightly timer were unchanged. There was one generation, no embedding call and no automatic retry; exact cost was not measured. Vector coverage remains 11 of 17 passages.</p>
+<ul>
+<li><a href="https://github.com/Y-Just-Y/my-app-studio/issues/11">Issue #11</a> · branch <a href="https://github.com/Y-Just-Y/my-app-studio/tree/codex/newark-briefing-desk"><code>codex/newark-briefing-desk</code></a>, commit <code>574fc35f8dbc97b88e4aabd6fec9feeb77c2d151</code>.</li>
+<li id="build-pr-status"><a href="https://github.com/Y-Just-Y/my-app-studio/pull/12">Draft PR #12</a>, stacked on <code>codex/portfolio-peer-feedback</code>; no merge is claimed.</li>
+<li><a href="https://github.com/Y-Just-Y/my-app-studio/blob/codex/newark-briefing-desk/docs/newark-briefing-desk.md">Feature guide</a> · <a href="https://github.com/Y-Just-Y/my-app-studio/blob/codex/newark-briefing-desk/docs/checks/newark-briefing-local-2026-11-30.json">Local check receipt</a>.</li>
+<li id="build-ci-status"><strong>CI:</strong> Linux and Windows both passed <a href="https://github.com/Y-Just-Y/my-app-studio/actions/runs/46569865034">run 46569865034</a> for deployed application revision <code>574fc35</code>.</li>
+<li id="build-host-status"><strong>Hosted feature:</strong> <a href="https://civic.lwdgyasteri.com/briefings">Civic <code>/briefings</code></a> activated November 30 at 10:43 p.m. Eastern. Briefings, its stylesheet, Ask Newark, research and the personal portfolio returned verified HTTPS 200; anonymous briefing creation returned 401.</li>
+<li id="build-receipt-status"><strong>Deployment/check receipt:</strong> <a href="https://github.com/Y-Just-Y/my-app-studio/blob/codex/newark-briefing-desk/docs/checks/newark-briefing-hosted-2026-11-30.json">hosted verification and recovery</a>.</li>
+<li id="build-canvas-status"><strong>Group Build Canvas submission:</strong> Pending; no completed Group Build is claimed.</li>
+</ul>
+<p>This is AI-assisted implementation/checking requested by Derrick, not Juan’s own build, test or review contribution. Juan’s Civic-account confirmation, further work and cross-review remain pending, alongside the planned manual/AI comparison and the approval/publication workflow. His previously verified GitHub WRITE access is a separate fact.</p>
+</section>
+<h2 id="historical-plan">Historical Plan snapshot · November 17, 2026</h2>
+<p class="record-link">The original Plan below is retained with its proposed work, dates and receipts. Its “planned” and “no results” statements describe that snapshot; use the current Build notes above for the first implemented feature. Current Canvas deadlines take precedence over the older milestone dates below; no new deadline is inferred here.</p>
 <article aria-label="Public group draft snapshot">
 <p>Derrick Parker and Juan · Working draft started November 11, 2026 · Requirements reviewed November 16 · Access and hosting update November 17, 2026 Eastern</p>
 <p>This Plan proposes <strong>Newark Briefing Desk</strong>, a shared system that turns selected official council records into a short briefing with source links, teammate review and approved publication. <strong>Topic agreement, learner-reported November 16:</strong> Derrick reports that Juan agreed to the Newark Briefing Desk topic. The exact pilot, workflow details and owner/reviewer split remain proposals for both teammates to confirm.</p>
