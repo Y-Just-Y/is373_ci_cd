@@ -9,7 +9,18 @@
       "1. Portfolio + career research",
       "2. RAG app + technical research"
     ],
-    "submission_status": "Prepared; submission receipt is recorded in the evolving individual record after actual Canvas confirmation"
+    "submission_status": "Submitted successfully; first attempt, on time",
+    "submitted_at_eastern": "2026-11-30T22:09-05:00",
+    "timestamp_precision": "Canvas displayed minute precision; seconds are not evidenced",
+    "receipt_url": "https://njit.instructure.com/courses/70733/assignments/769190/submissions/59682",
+    "observed_canvas_text": "Submitted! Nov 30 at 10:09pm",
+    "late_label_present": false,
+    "entry_headings_verified": [
+      "1. Portfolio + career research",
+      "2. RAG app + technical research"
+    ],
+    "canvas_word_count": 491,
+    "verified_by": "Native Safari editor readback and post-submit receipt"
   },
   "predeclared_expectations": {
     "scope": "AI-assisted public Build smoke test; expected values fixed before a generation request",
@@ -298,5 +309,12 @@
     "image_digest": "sha256:f2feccd71067c5e1fdbc751cdeb7f817f12deb7629467d5bb93aebc6bef6a5a7",
     "health": "healthy",
     "method": "Read-only SSH check of the existing deployment marker and Docker health; no server mutation"
-  }
+  },
+  "publication": {
+    "evidence_commit": "91898ece04eb9b70d8f34ed44e245778d65c53a7",
+    "workflow_url": "https://github.com/Y-Just-Y/is373_ci_cd/actions/runs/46566182254",
+    "workflow_conclusion": "success",
+    "verification": "Record, JSON and four JPGs returned HTTPS 200 and matched committed bytes before Canvas submission"
+  },
+  "receipt_recorded_at_utc": "2026-12-01T03:09:55.031078+00:00"
 }
