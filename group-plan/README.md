@@ -67,6 +67,42 @@ and the approval/publication workflow. His previously verified GitHub WRITE
 access is a separate fact. Current Canvas deadlines take precedence over the
 older milestone dates retained below; no new deadline is inferred here.
 
+### Public-data dashboard and weather clock · November 30
+
+At Derrick's request, AI added automatically checked Treasury, IMF, Census,
+council and Open-Meteo readings to the [Civic homepage](https://civic.lwdgyasteri.com/#civic-clock).
+The working Newark clock uses America/New_York time; original condition-driven
+weather scenes support reduced motion and a three-day model forecast. Census
+compares the same 2025 ACS release for Newark, Jersey City and Paterson, with
+margins of error. The world figure is government debt as percent GDP, excluding
+private-sector debt. Estimates, projections and introduced-budget status retain
+their labels.
+
+Source `c621fa0` activated at 11:48 p.m. Eastern after
+[Linux/Windows CI](https://github.com/Y-Just-Y/my-app-studio/actions/runs/46577815954)
+passed. All five actual feeds returned `ok` over HTTPS. The local full check
+passed 515 cases; Windows passed 513 with two OS-dependent symlink skips. At
+11:50 p.m., a real scheduled run succeeded and skipped fresh providers correctly.
+Minimum intervals are 15 minutes for weather, an hour for council/Treasury,
+a day for Census and a week for IMF, inspected by a five-minute scheduler.
+The browser checks the saved cache every minute. Publisher dates remain visible.
+
+The selected council import added three sources: current coverage is 19 sources,
+20 passages and 11 compatible vectors. Prior source versions, vector bytes,
+reviewed budget facts and private database fingerprints were preserved. The new
+December meeting is available lexically; complete semantic coverage needs the
+explicit paid embedding step. The app-only recreation retained the cache;
+four-database archives before and after activation passed separate restores.
+Caddy and the existing nightly budget timer were preserved. The worker uses
+only the private Census credential and made zero model/embedding requests.
+
+[Issue #13](https://github.com/Y-Just-Y/my-app-studio/issues/13) ·
+[Draft PR #14](https://github.com/Y-Just-Y/my-app-studio/pull/14) ·
+[Sources/ETL/update guide](https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-live-data/docs/civic-live-data.md) ·
+[Hosted check/recovery receipt](https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-live-data/docs/checks/civic-live-hosted-2026-11-30.json).
+This does not establish Juan's contribution, human cross-review, the manual/AI
+comparison, publication or a new Canvas submission.
+
 ## Historical Plan index · November 17, 2026 snapshot
 
 The original Plan below is retained with its proposed work, dates and receipts.
