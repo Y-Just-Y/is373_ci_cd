@@ -3,7 +3,7 @@
 Source index for **3. Group content system + problem research**. Continue the same evolving group record through Plan, Build, Release and Improve.
 
 - [Public group draft](https://y-just-y.github.io/is373_ci_cd/group-plan.html)
-- [Current Build notes · November 30](https://y-just-y.github.io/is373_ci_cd/group-plan.html#current-build)
+- [Current Build notes · December 1](https://y-just-y.github.io/is373_ci_cd/group-plan.html#current-build)
 - [Edit the shared HTML source on GitHub](https://github.com/Y-Just-Y/is373_ci_cd/edit/main/group-plan.html) · [HTML source](../group-plan.html)
 - [Read the Civic server copy](https://civic.lwdgyasteri.com/group-plan)
 - [Group Plan repository folder](https://github.com/Y-Just-Y/is373_ci_cd/tree/main/group-plan)
@@ -11,7 +11,7 @@ Source index for **3. Group content system + problem research**. Continue the sa
 
 GitHub is the shared editing route for verified collaborators. Public copies are reviewed published snapshots; future source edits need review and publication, not automatic synchronization. Juan does not need owner workspace access to read the full draft.
 
-## Current Build · November 30, 2026 Eastern
+## Current Build · Updated December 1, 2026 Eastern
 
 At Derrick’s request, AI assisted the first briefing feature in the existing
 Civic application. The live `/briefings` page lists imported meeting choices. A signed-in
@@ -102,6 +102,63 @@ only the private Census credential and made zero model/embedding requests.
 [Hosted check/recovery receipt](https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-live-data/docs/checks/civic-live-hosted-2026-11-30.json).
 This does not establish Juan's contribution, human cross-review, the manual/AI
 comparison, publication or a new Canvas submission.
+
+### Guarded assistant and meeting summaries · December 1
+
+Derrick requested an advanced Newark assistant, researched token/prompt-injection
+safeguards and signed-in meeting summaries. [Ask Newark](https://civic.lwdgyasteri.com/ask)
+can select one validated read-only tool for saved records, cached Newark weather
+or same-year city statistics. Compatible numeric differences are calculated by
+the server. No arbitrary URL, command, account/private-draft read or publication
+tool is available; national/world debt remains separate dashboard context.
+
+At the [Briefing desk](https://civic.lwdgyasteri.com/briefings), an explicit
+**Summarize meeting** click produces a cited preview of one meeting passage and
+up to four selected linked agenda passages. It does not save/share a draft or
+establish complete minutes or voting outcomes. Source-based drafting remains
+the default free path.
+
+Source `36c7e53` activated December 1 at 12:35 a.m. Eastern after
+[Linux/Windows CI](https://github.com/Y-Just-Y/my-app-studio/actions/runs/46583320283)
+passed. Local checks passed 627 cases; Windows passed 625 with two OS-dependent
+symlink skips. Controlled offline checks include 39 assistant/adversarial cases
+and actual gateway/HTTP/ledger integration with a mock provider transport.
+
+Two real paid operations used an isolated disposable member. The 2025 ACS answer
+kept Newark's 20.7% poverty estimate (MOE ±3.5), Jersey City's 13.5% (MOE ±2.3)
+and their server-calculated 7.2-percentage-point difference. The December 2
+meeting summary cited three saved passages, retained the 12:30 p.m. Council
+Chamber schedule, and distinguished first-reading agenda topics from adoption
+or votes. Both UUID replays returned 409 without additional usage or draft writes;
+an obvious credential override was refused before a model call.
+
+Three actual Responses calls used 3,785 input and 759 output tokens (4,544 total),
+with zero embeddings and zero automatic retries. Exact dollar cost was not measured.
+The disposable account/sessions were removed while charges were retained.
+All paid web paths share persistent authenticated request/token limits, including
+ten operations/account and thirty/app per UTC day, daily token ceilings and a
+one-million-token pilot allowance across days. Admins use the same limits.
+Provider billing and other clients remain separate. These bounded checks do
+not certify general model accuracy or injection resistance; citations need review.
+
+An ordinary app-only restart preserved all four databases’ complete table
+fingerprints, including charged usage and circuit state. A separate network-disabled
+restore of the final four-database archive matched every archived table. Original
+users/admin, drafts, corpus versions and vectors were preserved. Caddy, both
+private environments, Compose and both timers were unchanged. Signed-out
+desktop/390px pages retained readable login gates; signed-in UI uses controlled
+Chromium fixtures plus the actual isolated HTTPS operations above. A later
+Open-Meteo TLS handshake timeout kept the last good weather reading explicitly
+stale while scheduled checks continued; certificate validation was unchanged.
+
+[Issue #15](https://github.com/Y-Just-Y/my-app-studio/issues/15) ·
+[Draft PR #16](https://github.com/Y-Just-Y/my-app-studio/pull/16) ·
+[Use/operator guide](https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-assistant-guards/docs/civic-assistant.md) ·
+[Primary-sourced safety research](https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-assistant-guards/docs/research/civic-ai-safety.md) ·
+[Hosted trial/recovery receipt](https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-assistant-guards/docs/checks/civic-assistant-hosted-2026-12-01.json).
+AI assisted implementation and checking at Derrick's request. Juan's own work,
+cross-review, the manual/AI comparison, approval/publication and Group Build
+Canvas submission remain separate pending tasks. No merge is claimed.
 
 ## Historical Plan index · November 17, 2026 snapshot
 
