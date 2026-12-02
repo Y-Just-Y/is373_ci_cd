@@ -2,6 +2,7 @@
 
 Source index for **3. Group content system + problem research**. Continue the same evolving group record through Plan, Build, Release and Improve.
 
+- [Checked release and remaining team work](https://civic.lwdgyasteri.com/group-plan#checked-release)
 - [Public group draft](https://y-just-y.github.io/is373_ci_cd/group-plan.html)
 - [Current Build notes · December 1](https://y-just-y.github.io/is373_ci_cd/group-plan.html#current-build)
 - [Edit the shared HTML source on GitHub](https://github.com/Y-Just-Y/is373_ci_cd/edit/main/group-plan.html) · [HTML source](../group-plan.html)
@@ -190,3 +191,9 @@ The exact pilot, work split, Juan’s group research/review response and impleme
 [Derrick’s existing individual RAG source](https://github.com/Y-Just-Y/my-app-studio/tree/codex/newark-civic-rag) and [Newark research](https://civic.lwdgyasteri.com/research) are a prior individual baseline, not completed group work or Juan’s contribution. AI assistance and actual contribution notes are identified in the full group draft.
 
 This folder currently contains the group Plan index. The group implementation location will be recorded after agreement. Public read-only Plan links do not establish teammate review, editing access or repository collaboration.
+
+## Checked release · December 1–2, 2026 Eastern
+
+The current [checked-release section](https://civic.lwdgyasteri.com/group-plan#checked-release) records the integrated separate-reviewer/publication path, actual hosted source/AI/workflow checks, repeated official import, permissions and recovery. The [contribution section](https://civic.lwdgyasteri.com/group-plan#checked-release-contributions) keeps Juan’s own implementation and human cross-review pending, as Derrick confirmed. AI fixtures do not establish either teammate’s human review.
+
+Current Canvas Group Review 3 is due December 11 at 11:59 p.m. Eastern; the class demo must be complete by December 10 at 2:20 p.m. Each member submits their own contribution line. The earlier Plan and Build text above is historical; their old “not implemented” statements do not describe the current release. The original manual/AI experiment remains pending separately from the measured same-packet source-excerpt/AI presentation example.

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Newark Briefing Desk: current first-feature Build notes and the preserved November 17 group Plan snapshot, evidence, responsibilities and checks.">
-<title>Newark Briefing Desk · Group Plan and Build</title>
+<meta name="description" content="Newark Briefing Desk: checked-release workflow, current Build notes and the preserved November 17 group Plan snapshot, evidence, responsibilities and checks.">
+<title>Newark Briefing Desk · Plan, Build and Checked Release</title>
 <style>
 @page {size: Letter; margin: .67in .68in .7in;}
 *{box-sizing:border-box} body{font-family:Arial,Helvetica,sans-serif;color:#253640;font-size:10pt;line-height:1.43;margin:0}
@@ -41,12 +41,14 @@ footer{border-top:1px solid #ccd8de;margin-top:32px;padding-top:18px;font-size:1
 </style>
 </head>
 <body>
-<a class="skip-link" href="#plan-content">Skip to Plan</a>
+<a class="skip-link" href="#plan-content">Skip to record</a>
 <main id="plan-content" tabindex="-1">
 <header>
-<div class="record-link"><strong>Public group record</strong> · <a href="https://github.com/Y-Just-Y/is373_ci_cd/edit/main/group-plan.html">Edit shared source on GitHub</a> · <a href="https://civic.lwdgyasteri.com/group-plan">Read Civic server copy</a> · Build notes December 1 · Historical Plan snapshot November 17, 2026</div>
-<h1>Newark Briefing Desk · Group Plan and Build</h1>
+<div class="record-link"><strong>Public group record</strong> · <a href="https://github.com/Y-Just-Y/is373_ci_cd/edit/main/group-plan.html">Edit shared source on GitHub</a> · <a href="https://civic.lwdgyasteri.com/group-plan">Read Civic server copy</a> · Checked release December 1–2 · Historical Plan snapshot November 17, 2026</div>
+<h1>Newark Briefing Desk · Shared Project Record</h1>
 <nav class="plan-nav" aria-label="Record sections">
+<a href="#checked-release">Review 3 · Checked release</a>
+<a href="#checked-release-contributions">Team contributions and next steps</a>
 <a href="#current-build">Current Build · December 1</a>
 <a href="#guarded-assistant-build">Guarded assistant and meeting summaries</a>
 <a href="#historical-plan">Historical Plan · November 17</a>
@@ -64,6 +66,39 @@ footer{border-top:1px solid #ccd8de;margin-top:32px;padding-top:18px;font-size:1
 <a href="#changed-checked-and-next">Changed checked and next</a>
 </nav>
 </header>
+
+<section id="checked-release" aria-labelledby="checked-release-title">
+<h2 id="checked-release-title">Review 3 · Checked release · December 1–2, 2026 Eastern</h2>
+<p><strong>Working software; team evidence still pending.</strong> The <a href="https://civic.lwdgyasteri.com/briefings">hosted Briefing Desk</a> now integrates selected meeting sources, private drafts, separate-reviewer decisions and explicit public publication. <a href="https://civic.lwdgyasteri.com/briefings/published">Published briefings</a> lists only active approved snapshots. An empty list is expected until the team publishes a real reviewed briefing; disposable technical-test copies were withdrawn and removed. AI assisted implementation and checking at Derrick’s request.</p>
+<p><strong>Current Canvas requirements, checked December 1:</strong> <a href="https://njit.instructure.com/courses/70733/assignments/769193">Group Review 3</a> is due <strong>December 11, 2026 at 11:59 p.m. Eastern</strong>. The in-class demo is December 8 or 10 and must be complete by <strong>December 10 at 2:20 p.m.</strong> Each teammate submits this shared record’s <code>#checked-release</code> link and their own contribution line. These dates supersede the older milestones preserved below. No new Group Review 3 submission is claimed.</p>
+<h3>Integrated source-to-publication path</h3>
+<ol>
+<li>Select an imported official Newark meeting and up to four linked agenda passages. The immutable packet keeps source URLs, IDs, versions, hashes and fetched times. It represents selected metadata, not complete minutes or voting outcomes.</li>
+<li>Sign in, choose free source excerpts (the default) or explicitly request an AI draft, then edit the private briefing. Assign a different existing Civic account as reviewer.</li>
+<li>Send the current revision for review. The assigned reviewer reads the saved evidence and either requests changes or confirms that they checked the sources and approves that revision. Owners cannot approve their own drafts.</li>
+<li>The owner separately acknowledges public visibility and publishes. The public snapshot includes title, body, citations and evidence; it excludes account names/IDs, private draft IDs and review notes.</li>
+<li>Editing or reassigning resets approval and withdraws the old public copy. A changed source blocks approval/publication; a stale revision returns 409 and retains the unsaved note. Request changes remains available when evidence becomes stale. The owner may withdraw explicitly.</li>
+</ol>
+<p>These actions use server-side sessions, CSRF and revision/source checks. Unrelated members and administrators cannot access a private draft. Review/publication make no model calls and cannot change a role or token allowance. Private drafts never enter the RAG corpus. The existing four databases remain in the persistent runtime volume; two additive workflow/publication tables preserve the original fourteen draft columns.</p>
+<h3 id="checked-release-proof">Executed checks and bounded alternative</h3>
+<p><strong>Local engineering:</strong> Black/Pylint and 670 cases passed for the functional source; the asset fix adds two regressions (672). That includes 34 new workflow regressions and three new real-browser journeys. <strong>CI:</strong> the <a href="https://github.com/Y-Just-Y/my-app-studio/actions/runs/46609903647">functional run</a> passed Linux 670 and Windows 668 + two OS-specific skips; <a href="https://github.com/Y-Just-Y/my-app-studio/actions/runs/46812611709">asset-fix run</a> passed Linux 672 and Windows 670 + two skips. Fixtures and mocked provider cases are technical checks, not human review.</p>
+<p><strong>Actual hosted trace:</strong> a source-excerpt draft and one actual AI draft used the same frozen December 2 meeting <code>302237</code> version 1 and agenda items <code>518035</code>/<code>518036</code> version 1. The excerpts were 1,733 characters/249 whitespace-delimited words; the AI draft was 1,372 characters/208 words. AI inspection compared both actual bodies with the three saved passages: the 12:30 p.m. Council Chamber schedule, two listed ordinance topics, first-reading status and partial-coverage limits remained consistent, with three allowed citation IDs. This is a bounded comparison of two presentations. It is not a human-written baseline, a time-saving result, a general-quality benchmark or Juan’s review. The originally proposed human-written-versus-AI experiment remains pending.</p>
+<p>The actual hosted workflow covered request changes → edit → resubmit → approve → publish → anonymous read; then edit → withdrawn 404 → attempted publication without renewed approval 409 → reapprove/republication → explicit withdrawal. Stale revision returned 409 with its note preserved. An unrelated admin’s draft/read decision and an owner’s self-approval returned 404; invalid CSRF returned 403 and unknown action 422. Public snapshots were checked for private identifiers/notes. Free transitions left paid usage unchanged.</p>
+<p>Two actual official imports of one meeting and two linked agenda records each returned <code>0 inserted / 0 updated / 3 unchanged</code>. The first proof helper was corrected for source-title trimming before those two measured passes; its earlier missing counters were not invented. Source IDs, logical hashes, unaffected records and vector bytes were preserved. An ordinary app-only restart preserved all four databases’ full table fingerprints, usage and circuit state; a separate network-disabled restore matched the saved archive. The asset-only recreation also preserved every table fingerprint. No proxy, credential, timer or DNS change was required.</p>
+<p>Two paid operations for the supported RAG answer and paired AI briefing used three Responses calls and one query embedding, 6,251 accounted tokens, no automatic retries; exact cost was not measured. Test accounts/drafts/publications were removed while charges were retained. They are automated fixtures, not independent human identities or a completed real team publication. Current dated coverage is 19 sources/20 passages/11 compatible vectors, with the remaining passages searchable lexically.</p>
+<h3>Version and reproducible setup</h3>
+<p>Functional source <code>2c7399a424319be371cc4dc9b2dfe1bc8c6a3fc1</code>; current asset-only source <code>b20a8b7cbfac92db13e4e2f43d276ca14b7011a5</code>. The cache fix gives changed CSS/scripts content-hashed URLs; a returning production browser was rechecked at desktop and 390px without clearing its old cache. Core workflow/AI code is unchanged. <a href="https://github.com/Y-Just-Y/my-app-studio/tree/codex/civic-checked-release">Code</a> · <a href="https://github.com/Y-Just-Y/my-app-studio/issues/17">issue 17</a> · <a href="https://github.com/Y-Just-Y/my-app-studio/pull/18">draft PR 18</a> · <a href="https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-checked-release/docs/checked-release.md">exact setup/use guide</a> · <a href="https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-checked-release/docs/checks/checked-release-local-2026-12-01.json">local/CI receipt</a> · <a href="https://github.com/Y-Just-Y/my-app-studio/blob/codex/civic-checked-release/docs/checks/checked-release-hosted-2026-12-01.json">hosted outputs/import/recovery receipt</a>. No merge is claimed.</p>
+<h3 id="checked-release-contributions">Actual contributions and what remains</h3>
+<p><strong>Derrick:</strong> chose the Newark topic and supplied the official budget source; requested the Newark-only assistant, hosting/API budgets, data/clock work, safeguards and meeting summaries; approved the public portfolio contact and requested this checked-release workflow. Application implementation, deployment and these technical checks were AI-assisted at his direction. Earlier self-reported ASTERI work and actual portfolio feedback retain their own records. This update does not claim that Derrick manually wrote all generated code.</p>
+<p><strong>Juan (<code>jyb4</code>): pending.</strong> Derrick explicitly confirmed that Juan has not yet supplied a group implementation or cross-check. His earlier portfolio feedback, topic agreement and shared-record repository access are separate facts. Automated reviewer fixtures do not count as his contribution.</p>
+<ol>
+<li>Juan creates/signs into his own Civic account and supplies its username privately so the real briefing owner can assign him. No password or key is shared.</li>
+<li>Juan owns a meaningful implementation with a test and a commit/PR, for example title search on the published-briefing list. The public app repository can be forked; use <code>codex/civic-checked-release</code> as the PR base. This is a suggested task for him to accept, not work already attributed to him.</li>
+<li>Juan checks a real briefing’s claims and citations against the saved official passages and records his actual observations/decision. Derrick cross-checks Juan’s change and records his own observations. The team then approves and explicitly publishes the chosen revision.</li>
+<li>Add each member’s actual implementation, what they checked for the teammate, commit/PR and final briefing URL here; complete the class demo and each person’s own Canvas entry. Keep the unfinished human/AI experiment labeled pending if it is not performed.</li>
+</ol>
+<p><strong>Release limit:</strong> technical integration is checked; meaningful work and cross-review from both people, a real team publication and the class demo remain unfinished. A public link, account privilege or passing automated test does not complete those requirements. The historical Plan/Build sections below preserve what was known at their dates.</p>
+</section>
 <section id="current-build" aria-labelledby="current-build-title">
 <h2 id="current-build-title">Current Build · Updated December 1, 2026 Eastern</h2>
 <p><strong>Implemented and hosted, with AI assistance at Derrick’s request:</strong> <a href="https://civic.lwdgyasteri.com/briefings"><code>/briefings</code></a> lists imported meeting choices. A signed-in owner can create, edit and reload a private draft and assign an existing Civic account read-only reviewer access. Source-based drafting is the default: copied evidence with citation IDs, not an AI summary. AI-assisted drafting requires an explicit method choice.</p>
