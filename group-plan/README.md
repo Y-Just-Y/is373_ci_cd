@@ -194,6 +194,8 @@ This folder currently contains the group Plan index. The group implementation lo
 
 ## Checked release · December 1–2, 2026 Eastern
 
-The current [checked-release section](https://civic.lwdgyasteri.com/group-plan#checked-release) records the integrated separate-reviewer/publication path, actual hosted source/AI/workflow checks, repeated official import, permissions and recovery. The [contribution section](https://civic.lwdgyasteri.com/group-plan#checked-release-contributions) keeps Juan’s own implementation and human cross-review pending, as Derrick confirmed. AI fixtures do not establish either teammate’s human review.
+The [checked-release section](https://civic.lwdgyasteri.com/group-plan#checked-release) records the integrated source, draft, review and publication workflow, repeat imports, permissions and recovery.
 
 Current Canvas Group Review 3 is due December 11 at 11:59 p.m. Eastern; the class demo must be complete by December 10 at 2:20 p.m. Each member submits their own contribution line. The earlier Plan and Build text above is historical; their old “not implemented” statements do not describe the current release. The original manual/AI experiment remains pending separately from the measured same-packet source-excerpt/AI presentation example.
+
+**December 3 update.** Juan submitted published-briefing title search in [PR #23](https://github.com/Y-Just-Y/my-app-studio/pull/23). The [title-search check](https://civic.lwdgyasteri.com/group-plan#checked-release-title-search) records 55 passing tests on the exact PR, two additional findings, and 62 passing tests with a separate local correction. The November 24 briefing is assigned to Juan. His decision, both teammates’ personal checks, and publication remain pending.
